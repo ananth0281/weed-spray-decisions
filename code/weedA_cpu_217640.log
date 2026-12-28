@@ -1,0 +1,44 @@
+10:04:26 map 000: field covers 39.4% of the tiles; weed 5.47%, crop 5.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+10:04:26 map 000: labels [0, 2, 10000]; seam error row=6.50 col=17.29 -> row-wise layout
+10:04:44 map 001: field covers 40.7% of the tiles; weed 6.63%, crop 4.48% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+10:04:44 map 001: labels [0, 2, 10000]; seam error row=6.48 col=15.66 -> row-wise layout
+10:05:12 map 002: field covers 51.4% of the tiles; weed 1.42%, crop 3.31% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+10:05:12 map 002: labels [0, 2, 10000]; seam error row=6.30 col=17.18 -> row-wise layout
+10:05:25 map 004: field covers 54.2% of the tiles; weed 2.12%, crop 3.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+10:05:25 map 004: labels [0, 2, 10000]; seam error row=5.17 col=19.23 -> row-wise layout
+10:05:43 map 003: 17 x 12 row-wise (seam 6.0, next best 7.5); weed 2.64%, crop 5.14% of the field
+10:06:06 A seed 1 Pixel loss: test weed IoU 0.562, missed 9.4%, sprayed 32.4%
+10:06:25 A seed 1 Pixel + spray-cell loss: test weed IoU 0.531, missed 13.4%, sprayed 27.2%
+10:06:42 A seed 2 Pixel loss: test weed IoU 0.565, missed 10.8%, sprayed 30.6%
+10:07:01 A seed 2 Pixel + spray-cell loss: test weed IoU 0.506, missed 16.6%, sprayed 27.6%
+10:07:19 A seed 3 Pixel loss: test weed IoU 0.560, missed 7.2%, sprayed 34.7%
+10:07:37 A seed 3 Pixel + spray-cell loss: test weed IoU 0.544, missed 14.6%, sprayed 26.2%
+
+# Final results for the evaluation paper
+
+Test data opened here for the first time; all thresholds come from validation or labelled data.
+
+## A. WeedMap Germany: test map 003
+
+Models from Stages 2 and 3; rule and threshold chosen on the validation blocks for 10% missed. 20557 test cells, 5149 weedy.
+
+| Model | Seed | Weed IoU | Crop IoU | mIoU | Missed weedy cells (%) | Sprayed (%) | Clean sprayed (%) |
+|---|---|---|---|---|---|---|---|
+| Pixel loss | 1 | 0.562 | 0.789 | 0.775 | 9.4 | 32.4 | 13.0 |
+| Pixel + spray-cell loss | 1 | 0.531 | 0.779 | 0.759 | 13.4 | 27.2 | 7.3 |
+| Pixel loss | 2 | 0.565 | 0.793 | 0.777 | 10.8 | 30.6 | 11.0 |
+| Pixel + spray-cell loss | 2 | 0.506 | 0.779 | 0.751 | 16.6 | 27.6 | 9.0 |
+| Pixel loss | 3 | 0.560 | 0.749 | 0.759 | 7.2 | 34.7 | 15.3 |
+| Pixel + spray-cell loss | 3 | 0.544 | 0.776 | 0.763 | 14.6 | 26.2 | 6.4 |
+| Pixel loss | mean | 0.562 | 0.777 | 0.770 | 9.1 | 32.6 | 13.1 |
+| Pixel + spray-cell loss | mean | 0.527 | 0.778 | 0.758 | 14.9 | 27.0 | 7.6 |
+
+Equal sprayed area (new model sprays as many test cells as the baseline):
+
+| Seed | Sprayed (%) | Missed, pixel (%) | Missed, spray-cell (%) | Fewer missed (points) | 95% low | 95% high |
+|---|---|---|---|---|---|---|
+| 1 | 32.4 | 9.4 | 8.4 | +1.09 | -0.45 | +2.32 |
+| 2 | 30.6 | 10.8 | 13.8 | -2.99 | -6.02 | -0.27 |
+| 3 | 34.7 | 7.2 | 6.9 | +0.35 | -0.93 | +1.79 |
+
+10:07:37 Finished.

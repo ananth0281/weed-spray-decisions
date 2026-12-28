@@ -1,0 +1,108 @@
+08:57:48 Tiles found in /home/g700901/ananth/weed/data/weed/Tiles/RedEdge
+08:58:09 map 000: field covers 39.4% of the tiles; weed 5.47%, crop 5.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+08:58:09 map 000: labels [0, 2, 10000]; seam error row=6.50 col=17.29 -> row-wise layout
+08:58:33 map 001: field covers 40.7% of the tiles; weed 6.63%, crop 4.48% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+08:58:33 map 001: labels [0, 2, 10000]; seam error row=6.48 col=15.66 -> row-wise layout
+08:59:00 map 002: field covers 51.4% of the tiles; weed 1.42%, crop 3.31% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+08:59:00 map 002: labels [0, 2, 10000]; seam error row=6.30 col=17.18 -> row-wise layout
+08:59:13 map 004: field covers 54.2% of the tiles; weed 2.12%, crop 3.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+08:59:13 map 004: labels [0, 2, 10000]; seam error row=5.17 col=19.23 -> row-wise layout
+
+# Stage 1 report: data check
+
+A cell is weed-free if it has no weed pixel. Strict rule: a cell counts as weedy only with 10 or more weed pixels.
+
+| Map | Valid 25 cm cells | Weed-free 10 cm (%) | 25 cm (%) | 50 cm (%) | Strict rule 10 / 25 / 50 cm (%) |
+|---|---|---|---|---|---|
+| 000 | 23791 | 78.5 | 52.8 | 28.7 | 86.6 / 62.4 / 35.3 |
+| 001 | 19549 | 73.5 | 42.6 | 17.4 | 82.9 / 52.2 / 21.7 |
+| 002 | 35495 | 93.7 | 84.5 | 72.1 | 96.4 / 89.0 / 77.6 |
+| 004 | 17326 | 92.0 | 81.4 | 65.5 | 95.0 / 85.5 / 70.2 |
+| All | 96161 | 85.5 | 67.6 | 49.1 | 91.0 / 74.3 / 54.5 |
+
+Limit: at least 20% weed-free cells.
+**Decision: CONTINUE with 25 cm as the main cell size.**
+
+08:59:16 map 000: 4 of 20 blocks held out for validation
+08:59:16 map 001: 3 of 16 blocks held out for validation
+08:59:16 map 002: 6 of 28 blocks held out for validation
+08:59:16 map 004: 3 of 14 blocks held out for validation
+09:00:10 device: NVIDIA A100 80GB PCIe
+09:00:12 band mean [89.15, 90.19, 79.18, 80.55, 73.36] std [20.29, 19.19, 19.41, 20.87, 19.45]
+09:00:32 167293 possible training crops; 60 steps per epoch, 100 epochs
+09:00:51 seed 1 epoch 5/100 loss 0.5222 val weed IoU 0.5862 mIoU 0.7567 (0.3 min)
+09:01:02 seed 1 epoch 10/100 loss 0.3167 val weed IoU 0.5817 mIoU 0.7616 (0.5 min)
+09:01:11 seed 1 epoch 15/100 loss 0.2592 val weed IoU 0.5865 mIoU 0.7658 (0.6 min)
+09:01:22 seed 1 epoch 20/100 loss 0.2358 val weed IoU 0.6308 mIoU 0.7845 (0.8 min)
+09:01:33 seed 1 epoch 25/100 loss 0.2297 val weed IoU 0.6264 mIoU 0.7815 (1.0 min)
+09:01:42 seed 1 epoch 30/100 loss 0.2140 val weed IoU 0.6452 mIoU 0.7970 (1.1 min)
+09:01:53 seed 1 epoch 35/100 loss 0.2077 val weed IoU 0.6281 mIoU 0.7864 (1.3 min)
+09:02:03 seed 1 epoch 40/100 loss 0.2033 val weed IoU 0.5973 mIoU 0.7753 (1.5 min)
+09:02:12 seed 1 epoch 45/100 loss 0.1969 val weed IoU 0.6177 mIoU 0.7875 (1.6 min)
+09:02:22 seed 1 epoch 50/100 loss 0.1947 val weed IoU 0.6377 mIoU 0.7946 (1.8 min)
+09:02:31 seed 1 epoch 55/100 loss 0.1864 val weed IoU 0.6198 mIoU 0.7844 (2.0 min)
+09:02:40 seed 1 epoch 60/100 loss 0.1833 val weed IoU 0.6339 mIoU 0.7872 (2.1 min)
+09:02:50 seed 1 epoch 65/100 loss 0.1836 val weed IoU 0.6313 mIoU 0.7926 (2.3 min)
+09:02:59 seed 1 epoch 70/100 loss 0.1765 val weed IoU 0.6351 mIoU 0.7949 (2.4 min)
+09:03:09 seed 1 epoch 75/100 loss 0.1743 val weed IoU 0.6293 mIoU 0.7912 (2.6 min)
+09:03:18 seed 1 epoch 80/100 loss 0.1743 val weed IoU 0.6334 mIoU 0.7873 (2.7 min)
+09:03:27 seed 1 epoch 85/100 loss 0.1738 val weed IoU 0.6279 mIoU 0.7896 (2.9 min)
+09:03:36 seed 1 epoch 90/100 loss 0.1681 val weed IoU 0.6377 mIoU 0.7931 (3.0 min)
+09:03:46 seed 1 epoch 95/100 loss 0.1684 val weed IoU 0.6360 mIoU 0.7904 (3.2 min)
+09:03:55 seed 1 epoch 100/100 loss 0.1716 val weed IoU 0.6373 mIoU 0.7928 (3.4 min)
+09:04:07 seed 2 epoch 5/100 loss 0.8475 val weed IoU 0.5776 mIoU 0.7402 (0.2 min)
+09:04:18 seed 2 epoch 10/100 loss 0.3812 val weed IoU 0.5988 mIoU 0.7642 (0.3 min)
+09:04:29 seed 2 epoch 15/100 loss 0.2823 val weed IoU 0.6328 mIoU 0.7827 (0.5 min)
+09:04:40 seed 2 epoch 20/100 loss 0.2490 val weed IoU 0.6296 mIoU 0.7842 (0.7 min)
+09:04:49 seed 2 epoch 25/100 loss 0.2291 val weed IoU 0.6457 mIoU 0.7917 (0.8 min)
+09:04:59 seed 2 epoch 30/100 loss 0.2240 val weed IoU 0.6250 mIoU 0.7840 (1.0 min)
+09:05:08 seed 2 epoch 35/100 loss 0.2192 val weed IoU 0.6497 mIoU 0.7951 (1.2 min)
+09:05:19 seed 2 epoch 40/100 loss 0.2074 val weed IoU 0.6516 mIoU 0.7956 (1.3 min)
+09:05:30 seed 2 epoch 45/100 loss 0.2009 val weed IoU 0.6398 mIoU 0.7942 (1.5 min)
+09:05:39 seed 2 epoch 50/100 loss 0.1913 val weed IoU 0.6517 mIoU 0.7937 (1.7 min)
+09:05:49 seed 2 epoch 55/100 loss 0.1936 val weed IoU 0.6449 mIoU 0.7947 (1.9 min)
+09:05:59 seed 2 epoch 60/100 loss 0.1931 val weed IoU 0.6441 mIoU 0.7961 (2.0 min)
+09:06:08 seed 2 epoch 65/100 loss 0.1855 val weed IoU 0.6291 mIoU 0.7900 (2.2 min)
+09:06:17 seed 2 epoch 70/100 loss 0.1766 val weed IoU 0.6560 mIoU 0.8010 (2.3 min)
+09:06:27 seed 2 epoch 75/100 loss 0.1755 val weed IoU 0.6553 mIoU 0.8023 (2.5 min)
+09:06:37 seed 2 epoch 80/100 loss 0.1759 val weed IoU 0.6381 mIoU 0.7938 (2.6 min)
+09:06:46 seed 2 epoch 85/100 loss 0.1720 val weed IoU 0.6401 mIoU 0.7936 (2.8 min)
+09:06:55 seed 2 epoch 90/100 loss 0.1690 val weed IoU 0.6284 mIoU 0.7887 (3.0 min)
+09:07:04 seed 2 epoch 95/100 loss 0.1708 val weed IoU 0.6353 mIoU 0.7906 (3.1 min)
+09:07:14 seed 2 epoch 100/100 loss 0.1719 val weed IoU 0.6308 mIoU 0.7886 (3.3 min)
+09:07:25 seed 3 epoch 5/100 loss 0.6202 val weed IoU 0.5919 mIoU 0.7535 (0.2 min)
+09:07:35 seed 3 epoch 10/100 loss 0.3404 val weed IoU 0.6012 mIoU 0.7691 (0.3 min)
+09:07:46 seed 3 epoch 15/100 loss 0.2600 val weed IoU 0.6386 mIoU 0.7859 (0.5 min)
+09:07:57 seed 3 epoch 20/100 loss 0.2396 val weed IoU 0.6439 mIoU 0.7934 (0.7 min)
+09:08:07 seed 3 epoch 25/100 loss 0.2287 val weed IoU 0.6289 mIoU 0.7852 (0.9 min)
+09:08:16 seed 3 epoch 30/100 loss 0.2162 val weed IoU 0.6477 mIoU 0.7969 (1.0 min)
+09:08:27 seed 3 epoch 35/100 loss 0.2118 val weed IoU 0.6551 mIoU 0.7986 (1.2 min)
+09:08:38 seed 3 epoch 40/100 loss 0.2019 val weed IoU 0.6397 mIoU 0.7918 (1.4 min)
+09:08:47 seed 3 epoch 45/100 loss 0.1960 val weed IoU 0.6434 mIoU 0.7963 (1.5 min)
+09:08:56 seed 3 epoch 50/100 loss 0.2024 val weed IoU 0.6389 mIoU 0.7942 (1.7 min)
+09:09:06 seed 3 epoch 55/100 loss 0.1879 val weed IoU 0.6482 mIoU 0.7961 (1.8 min)
+09:09:15 seed 3 epoch 60/100 loss 0.1819 val weed IoU 0.6438 mIoU 0.7927 (2.0 min)
+09:09:24 seed 3 epoch 65/100 loss 0.1793 val weed IoU 0.6536 mIoU 0.8010 (2.1 min)
+09:09:34 seed 3 epoch 70/100 loss 0.1746 val weed IoU 0.6429 mIoU 0.7973 (2.3 min)
+09:09:43 seed 3 epoch 75/100 loss 0.1706 val weed IoU 0.6463 mIoU 0.7957 (2.5 min)
+09:09:53 seed 3 epoch 80/100 loss 0.1681 val weed IoU 0.6417 mIoU 0.7983 (2.6 min)
+09:10:02 seed 3 epoch 85/100 loss 0.1677 val weed IoU 0.6520 mIoU 0.8005 (2.8 min)
+09:10:11 seed 3 epoch 90/100 loss 0.1684 val weed IoU 0.6497 mIoU 0.7999 (2.9 min)
+09:10:20 seed 3 epoch 95/100 loss 0.1665 val weed IoU 0.6470 mIoU 0.7967 (3.1 min)
+09:10:30 seed 3 epoch 100/100 loss 0.1649 val weed IoU 0.6513 mIoU 0.7989 (3.2 min)
+
+# Stage 2 report: baseline
+
+U-Net, ResNet-34 (ImageNet start), cross-entropy + Dice, 100 epochs. Validation blocks only; 25 cm cells.
+
+| Seed | Weed IoU | mIoU | Cells missed (%) | Sprayed area (%) | Area needed (%) | Extra area (points) | Clean cells sprayed (%) |
+|---|---|---|---|---|---|---|---|
+| 1 | 0.645 | 0.797 | 10.0 | 32.0 | 26.5 | 5.5 | 7.8 |
+| 2 | 0.656 | 0.801 | 10.0 | 32.1 | 26.5 | 5.6 | 7.9 |
+| 3 | 0.655 | 0.799 | 10.0 | 31.9 | 26.5 | 5.5 | 7.8 |
+| Mean | 0.652 | 0.799 | 10.0 | 32.0 | 26.5 | 5.5 | 7.8 |
+
+Limit: at least 5 points of extra area.
+**Decision: CONTINUE to Stage 3. The tuned baseline still wastes spray.**
+
+09:10:31 Finished.

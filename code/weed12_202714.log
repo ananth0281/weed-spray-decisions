@@ -1,0 +1,49 @@
+19:00:17 Tiles found in /home/g700901/ananth/weed/data/weed/Tiles/RedEdge
+19:00:36 map 000: labels [0, 2, 10000]; seam error row=0.00 col=0.00 -> row-wise layout
+19:00:52 map 001: labels [0, 2, 10000]; seam error row=0.00 col=0.00 -> row-wise layout
+19:01:20 map 002: labels [0, 2, 10000]; seam error row=0.00 col=0.00 -> row-wise layout
+19:01:35 map 004: labels [0, 2, 10000]; seam error row=0.00 col=0.00 -> row-wise layout
+
+# Stage 1 report: data check
+
+A cell is weed-free if it has no weed pixel. Strict rule: a cell counts as weedy only with 10 or more weed pixels.
+
+| Map | Valid 25 cm cells | Weed-free 10 cm (%) | 25 cm (%) | 50 cm (%) | Strict rule 10 / 25 / 50 cm (%) |
+|---|---|---|---|---|---|
+| 000 | 36405 | 100.0 | 100.0 | 100.0 | 100.0 / 100.0 / 100.0 |
+| 001 | 28460 | 100.0 | 100.0 | 99.9 | 100.0 / 100.0 / 100.0 |
+| 002 | 33307 | 100.0 | 100.0 | 100.0 | 100.0 / 100.0 / 100.0 |
+| 004 | 14434 | 100.0 | 100.0 | 100.0 | 100.0 / 100.0 / 100.0 |
+| All | 112606 | 100.0 | 100.0 | 100.0 | 100.0 / 100.0 / 100.0 |
+
+Limit: at least 20% weed-free cells.
+**Decision: CONTINUE with 25 cm as the main cell size.**
+
+19:01:38 map 000: 6 of 31 blocks held out for validation
+19:01:38 map 001: 5 of 27 blocks held out for validation
+19:01:38 map 002: 6 of 31 blocks held out for validation
+19:01:38 map 004: 3 of 15 blocks held out for validation
+19:02:39 device: NVIDIA A100 80GB PCIe
+19:02:40 band mean [0.0, 0.0, 0.0, 0.0, 0.0] std [0.0, 0.0, 0.0, 0.0, 0.0]
+19:02:59 169677 possible training crops; 71 steps per epoch, 100 epochs
+19:03:20 seed 1 epoch 5/100 loss 0.7738 val weed IoU 0.0000 mIoU 0.3333 (0.3 min)
+19:03:35 seed 1 epoch 10/100 loss 0.7013 val weed IoU 0.0000 mIoU 0.3333 (0.6 min)
+19:03:46 seed 1 epoch 15/100 loss 0.6835 val weed IoU 0.0000 mIoU 0.3333 (0.7 min)
+19:03:57 seed 1 epoch 20/100 loss 0.6760 val weed IoU 0.0000 mIoU 0.3333 (0.9 min)
+19:04:07 seed 1 epoch 25/100 loss 0.6723 val weed IoU 0.0000 mIoU 0.3333 (1.1 min)
+19:04:19 seed 1 epoch 30/100 loss 0.6702 val weed IoU 0.0000 mIoU 0.3333 (1.3 min)
+19:04:29 seed 1 epoch 35/100 loss 0.6688 val weed IoU 0.0000 mIoU 0.3333 (1.5 min)
+19:04:40 seed 1 epoch 40/100 loss 0.6677 val weed IoU 0.0000 mIoU 0.3333 (1.6 min)
+19:04:51 seed 1 epoch 45/100 loss 0.6668 val weed IoU 0.0000 mIoU 0.3333 (1.8 min)
+19:05:02 seed 1 epoch 50/100 loss 0.6657 val weed IoU 0.0000 mIoU 0.3333 (2.0 min)
+19:05:12 seed 1 epoch 55/100 loss 0.6637 val weed IoU 0.0000 mIoU 0.3333 (2.2 min)
+19:05:23 seed 1 epoch 60/100 loss 0.6566 val weed IoU 0.0000 mIoU 0.3333 (2.4 min)
+19:05:33 seed 1 epoch 65/100 loss 0.4661 val weed IoU 0.0000 mIoU 0.3333 (2.5 min)
+19:05:44 seed 1 epoch 70/100 loss 0.1285 val weed IoU 0.0000 mIoU 0.3333 (2.7 min)
+19:05:54 seed 1 epoch 75/100 loss 0.1140 val weed IoU 0.0000 mIoU 0.3333 (2.9 min)
+19:06:05 seed 1 epoch 80/100 loss 0.0746 val weed IoU 0.0000 mIoU 0.3333 (3.1 min)
+19:06:15 seed 1 epoch 85/100 loss 0.0945 val weed IoU 0.0000 mIoU 0.3333 (3.2 min)
+19:06:26 seed 1 epoch 90/100 loss 0.0794 val weed IoU 0.0000 mIoU 0.3333 (3.4 min)
+19:06:37 seed 1 epoch 95/100 loss 0.0997 val weed IoU 0.0000 mIoU 0.3333 (3.6 min)
+19:06:48 seed 1 epoch 100/100 loss 0.0886 val weed IoU 0.0000 mIoU 0.3333 (3.8 min)
+ERROR: validation blocks hold only one kind of cell; change the blocks

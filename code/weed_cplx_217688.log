@@ -1,0 +1,3 @@
+threads: 16
+5 bands: params 24.44 M, GMACs at 224x224 6.08, GFLOPs at 224x224 12.15, CPU time per 384x480 tile 68.3 ms
+4 bands: params 24.44 M, GMACs at 224x224 6.04, GFLOPs at 224x224 12.07, CPU time per 384x480 tile 66.3 ms

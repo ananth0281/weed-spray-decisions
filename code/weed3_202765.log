@@ -1,0 +1,129 @@
+09:44:53 map 000: field covers 39.4% of the tiles; weed 5.47%, crop 5.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+09:44:53 map 000: labels [0, 2, 10000]; seam error row=6.50 col=17.29 -> row-wise layout
+09:45:01 map 001: field covers 40.7% of the tiles; weed 6.63%, crop 4.48% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+09:45:01 map 001: labels [0, 2, 10000]; seam error row=6.48 col=15.66 -> row-wise layout
+09:45:12 map 002: field covers 51.4% of the tiles; weed 1.42%, crop 3.31% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+09:45:12 map 002: labels [0, 2, 10000]; seam error row=6.30 col=17.18 -> row-wise layout
+09:45:18 map 004: field covers 54.2% of the tiles; weed 2.12%, crop 3.88% of the field; empty pixels inside the field 0.00%, image pixels outside it 0.00%
+09:45:18 map 004: labels [0, 2, 10000]; seam error row=5.17 col=19.23 -> row-wise layout
+09:45:39 167293 possible crops, 60 steps per epoch, 100 epochs
+09:45:42 baseline seed 1: weed IoU 0.6452 (Stage 2: 0.6452), sprayed 31.96% (Stage 2: 31.96%)
+09:45:45 baseline seed 2: weed IoU 0.6560 (Stage 2: 0.6560), sprayed 32.06% (Stage 2: 32.06%)
+09:45:47 baseline seed 3: weed IoU 0.6551 (Stage 2: 0.6551), sprayed 31.94% (Stage 2: 31.94%)
+09:46:49 lambda 0.5 k 10 seed 1 epoch 25: pixel 0.2753 cell 0.5006 weed IoU 0.6249 (1.0 min)
+09:47:47 lambda 0.5 k 10 seed 1 epoch 50: pixel 0.2347 cell 0.4172 weed IoU 0.6355 (2.0 min)
+09:48:45 lambda 0.5 k 10 seed 1 epoch 75: pixel 0.2168 cell 0.3684 weed IoU 0.6256 (3.0 min)
+09:49:41 lambda 0.5 k 10 seed 1 epoch 100: pixel 0.2122 cell 0.3509 weed IoU 0.6287 (3.9 min)
+09:49:42 lambda 0.5 k 10 seed 1: missed 10.00% -> 10.10% at 32.0% sprayed; weed IoU 0.645 -> 0.635
+09:50:46 lambda 0.5 k 10 seed 2 epoch 25: pixel 0.2709 cell 0.4596 weed IoU 0.5998 (1.0 min)
+09:51:42 lambda 0.5 k 10 seed 2 epoch 50: pixel 0.2282 cell 0.3985 weed IoU 0.6097 (2.0 min)
+09:52:38 lambda 0.5 k 10 seed 2 epoch 75: pixel 0.2129 cell 0.3586 weed IoU 0.6292 (2.9 min)
+09:53:36 lambda 0.5 k 10 seed 2 epoch 100: pixel 0.2111 cell 0.3537 weed IoU 0.6216 (3.9 min)
+09:53:38 lambda 0.5 k 10 seed 2: missed 10.00% -> 9.77% at 32.1% sprayed; weed IoU 0.656 -> 0.629
+09:54:41 lambda 0.5 k 10 seed 3 epoch 25: pixel 0.2723 cell 0.4866 weed IoU 0.6011 (1.0 min)
+09:55:34 lambda 0.5 k 10 seed 3 epoch 50: pixel 0.2434 cell 0.4249 weed IoU 0.6141 (1.9 min)
+09:56:28 lambda 0.5 k 10 seed 3 epoch 75: pixel 0.2132 cell 0.3611 weed IoU 0.6162 (2.8 min)
+09:57:25 lambda 0.5 k 10 seed 3 epoch 100: pixel 0.2031 cell 0.3426 weed IoU 0.6231 (3.8 min)
+09:57:27 lambda 0.5 k 10 seed 3: missed 10.00% -> 9.85% at 31.9% sprayed; weed IoU 0.655 -> 0.627
+09:57:27 The first setting did not pass. Trying the one planned tuning round.
+09:58:28 lambda 0.2 k 10 seed 1 epoch 25: pixel 0.2502 cell 0.5280 weed IoU 0.6181 (1.0 min)
+09:59:27 lambda 0.2 k 10 seed 1 epoch 50: pixel 0.2114 cell 0.4504 weed IoU 0.6356 (2.0 min)
+10:00:22 lambda 0.2 k 10 seed 1 epoch 75: pixel 0.1924 cell 0.4151 weed IoU 0.6270 (2.9 min)
+10:01:13 lambda 0.2 k 10 seed 1 epoch 100: pixel 0.1885 cell 0.3997 weed IoU 0.6315 (3.8 min)
+10:01:21 lambda 0.2 k 10 seed 1: missed 10.00% -> 10.59% at 32.0% sprayed; weed IoU 0.645 -> 0.637
+10:02:41 lambda 0.2 k 10 seed 2 epoch 25: pixel 0.2504 cell 0.4980 weed IoU 0.6210 (1.2 min)
+10:03:38 lambda 0.2 k 10 seed 2 epoch 50: pixel 0.2104 cell 0.4407 weed IoU 0.6226 (2.1 min)
+10:04:33 lambda 0.2 k 10 seed 2 epoch 75: pixel 0.1924 cell 0.4027 weed IoU 0.6306 (3.1 min)
+10:05:32 lambda 0.2 k 10 seed 2 epoch 100: pixel 0.1893 cell 0.3954 weed IoU 0.6231 (4.0 min)
+10:05:33 lambda 0.2 k 10 seed 2: missed 10.00% -> 10.05% at 32.1% sprayed; weed IoU 0.656 -> 0.641
+10:06:36 lambda 0.2 k 10 seed 3 epoch 25: pixel 0.2499 cell 0.5276 weed IoU 0.6228 (1.0 min)
+10:07:34 lambda 0.2 k 10 seed 3 epoch 50: pixel 0.2205 cell 0.4658 weed IoU 0.6359 (2.0 min)
+10:08:32 lambda 0.2 k 10 seed 3 epoch 75: pixel 0.1897 cell 0.4023 weed IoU 0.6379 (3.0 min)
+10:09:24 lambda 0.2 k 10 seed 3 epoch 100: pixel 0.1825 cell 0.3855 weed IoU 0.6417 (3.8 min)
+10:09:25 lambda 0.2 k 10 seed 3: missed 10.00% -> 10.43% at 31.9% sprayed; weed IoU 0.655 -> 0.643
+10:10:26 lambda 1.0 k 10 seed 1 epoch 25: pixel 0.3021 cell 0.4789 weed IoU 0.5463 (1.0 min)
+10:11:27 lambda 1.0 k 10 seed 1 epoch 50: pixel 0.2592 cell 0.3992 weed IoU 0.6034 (2.0 min)
+10:12:25 lambda 1.0 k 10 seed 1 epoch 75: pixel 0.2417 cell 0.3572 weed IoU 0.6068 (3.0 min)
+10:13:23 lambda 1.0 k 10 seed 1 epoch 100: pixel 0.2399 cell 0.3363 weed IoU 0.6110 (4.0 min)
+10:13:27 lambda 1.0 k 10 seed 1: missed 10.00% -> 9.60% at 32.0% sprayed; weed IoU 0.645 -> 0.619
+10:14:30 lambda 1.0 k 10 seed 2 epoch 25: pixel 0.3033 cell 0.4538 weed IoU 0.5868 (1.0 min)
+10:15:26 lambda 1.0 k 10 seed 2 epoch 50: pixel 0.2508 cell 0.3806 weed IoU 0.5915 (2.0 min)
+10:16:24 lambda 1.0 k 10 seed 2 epoch 75: pixel 0.2353 cell 0.3408 weed IoU 0.6143 (2.9 min)
+10:17:28 lambda 1.0 k 10 seed 2 epoch 100: pixel 0.2330 cell 0.3345 weed IoU 0.6135 (4.0 min)
+10:17:29 lambda 1.0 k 10 seed 2: missed 10.00% -> 9.01% at 32.1% sprayed; weed IoU 0.656 -> 0.616
+10:18:34 lambda 1.0 k 10 seed 3 epoch 25: pixel 0.2964 cell 0.4740 weed IoU 0.5876 (1.1 min)
+10:19:25 lambda 1.0 k 10 seed 3 epoch 50: pixel 0.2634 cell 0.4155 weed IoU 0.5943 (1.9 min)
+10:20:20 lambda 1.0 k 10 seed 3 epoch 75: pixel 0.2355 cell 0.3429 weed IoU 0.6062 (2.8 min)
+10:21:23 lambda 1.0 k 10 seed 3 epoch 100: pixel 0.2263 cell 0.3279 weed IoU 0.6131 (3.9 min)
+10:21:24 lambda 1.0 k 10 seed 3: missed 10.00% -> 9.60% at 31.9% sprayed; weed IoU 0.655 -> 0.614
+10:22:25 lambda 0.5 k 5 seed 1 epoch 25: pixel 0.2707 cell 0.4960 weed IoU 0.5641 (1.0 min)
+10:23:26 lambda 0.5 k 5 seed 1 epoch 50: pixel 0.2275 cell 0.4050 weed IoU 0.6283 (2.0 min)
+10:24:24 lambda 0.5 k 5 seed 1 epoch 75: pixel 0.2115 cell 0.3665 weed IoU 0.6391 (3.0 min)
+10:25:27 lambda 0.5 k 5 seed 1 epoch 100: pixel 0.2054 cell 0.3433 weed IoU 0.6403 (4.0 min)
+10:25:28 lambda 0.5 k 5 seed 1: missed 10.00% -> 9.57% at 32.0% sprayed; weed IoU 0.645 -> 0.644
+10:26:31 lambda 0.5 k 5 seed 2 epoch 25: pixel 0.2686 cell 0.4600 weed IoU 0.6139 (1.0 min)
+10:27:31 lambda 0.5 k 5 seed 2 epoch 50: pixel 0.2230 cell 0.3863 weed IoU 0.6189 (2.0 min)
+10:28:34 lambda 0.5 k 5 seed 2 epoch 75: pixel 0.2081 cell 0.3581 weed IoU 0.6372 (3.1 min)
+10:29:27 lambda 0.5 k 5 seed 2 epoch 100: pixel 0.2042 cell 0.3413 weed IoU 0.6387 (4.0 min)
+10:29:28 lambda 0.5 k 5 seed 2: missed 10.00% -> 9.52% at 32.1% sprayed; weed IoU 0.656 -> 0.639
+10:30:30 lambda 0.5 k 5 seed 3 epoch 25: pixel 0.2686 cell 0.4911 weed IoU 0.6285 (1.0 min)
+10:31:28 lambda 0.5 k 5 seed 3 epoch 50: pixel 0.2374 cell 0.4315 weed IoU 0.6329 (2.0 min)
+10:32:22 lambda 0.5 k 5 seed 3 epoch 75: pixel 0.2081 cell 0.3613 weed IoU 0.6306 (2.9 min)
+10:33:19 lambda 0.5 k 5 seed 3 epoch 100: pixel 0.1995 cell 0.3421 weed IoU 0.6150 (3.8 min)
+10:33:23 lambda 0.5 k 5 seed 3: missed 10.00% -> 10.51% at 31.9% sprayed; weed IoU 0.655 -> 0.633
+10:34:23 lambda 0.5 k 25 seed 1 epoch 25: pixel 0.3004 cell 0.5302 weed IoU 0.5676 (1.0 min)
+10:35:23 lambda 0.5 k 25 seed 1 epoch 50: pixel 0.2576 cell 0.4433 weed IoU 0.5742 (2.0 min)
+10:36:19 lambda 0.5 k 25 seed 1 epoch 75: pixel 0.2410 cell 0.3969 weed IoU 0.5708 (2.9 min)
+10:37:14 lambda 0.5 k 25 seed 1 epoch 100: pixel 0.2381 cell 0.3843 weed IoU 0.5679 (3.8 min)
+10:37:15 lambda 0.5 k 25 seed 1: missed 10.00% -> 10.23% at 32.0% sprayed; weed IoU 0.645 -> 0.586
+10:38:19 lambda 0.5 k 25 seed 2 epoch 25: pixel 0.2916 cell 0.4882 weed IoU 0.5381 (1.0 min)
+10:39:14 lambda 0.5 k 25 seed 2 epoch 50: pixel 0.2512 cell 0.4190 weed IoU 0.5629 (2.0 min)
+10:40:09 lambda 0.5 k 25 seed 2 epoch 75: pixel 0.2350 cell 0.3814 weed IoU 0.5697 (2.9 min)
+10:41:05 lambda 0.5 k 25 seed 2 epoch 100: pixel 0.2345 cell 0.3762 weed IoU 0.5725 (3.8 min)
+10:41:07 lambda 0.5 k 25 seed 2: missed 10.00% -> 10.23% at 32.1% sprayed; weed IoU 0.656 -> 0.578
+10:42:08 lambda 0.5 k 25 seed 3 epoch 25: pixel 0.2912 cell 0.5105 weed IoU 0.5479 (1.0 min)
+10:43:04 lambda 0.5 k 25 seed 3 epoch 50: pixel 0.2646 cell 0.4542 weed IoU 0.5573 (1.9 min)
+10:43:57 lambda 0.5 k 25 seed 3 epoch 75: pixel 0.2355 cell 0.3818 weed IoU 0.5695 (2.8 min)
+10:44:53 lambda 0.5 k 25 seed 3 epoch 100: pixel 0.2259 cell 0.3734 weed IoU 0.5802 (3.8 min)
+10:44:55 lambda 0.5 k 25 seed 3: missed 10.00% -> 10.48% at 31.9% sprayed; weed IoU 0.655 -> 0.582
+
+# Stage 3 report: spray-cell loss
+
+Validation blocks only; 25 cm cells; costs 5 : 1. Reported setting: lambda = 1.0, k = 10 (chosen in the tuning round).
+
+| Seed | Sprayed area (%) | Missed, baseline (%) | Missed, new loss (%) | Difference (points) | 95% interval | Area for 10% missed, new loss (%) | Weed IoU, baseline | Weed IoU, new |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 32.0 | 10.00 | 9.60 | +0.40 | -1.49 to 2.28 | 31.6 | 0.645 | 0.619 |
+| 2 | 32.1 | 10.00 | 9.01 | +0.99 | -0.17 to 2.24 | 31.3 | 0.656 | 0.616 |
+| 3 | 31.9 | 10.00 | 9.60 | +0.40 | -1.13 to 2.03 | 31.7 | 0.655 | 0.614 |
+| Mean | 32.0 | 10.00 | 9.40 | +0.59 | - | 31.5 | 0.652 | 0.616 |
+
+## All settings tried
+
+| lambda | k | Mean difference (points) | Worst seed (points) | Mean weed IoU |
+|---|---|---|---|---|
+| 0.5 | 10 | +0.09 | -0.10 | 0.631 |
+| 0.2 | 10 | -0.36 | -0.59 | 0.640 |
+| 1.0 | 10 | +0.59 | +0.40 | 0.616 |
+| 0.5 | 5 | +0.13 | -0.51 | 0.639 |
+| 0.5 | 25 | -0.31 | -0.48 | 0.582 |
+
+## Where weeds are missed (mean of seeds, equal sprayed area)
+
+| Group | Weedy cells | Missed, baseline (%) | Missed, new loss (%) |
+|---|---|---|---|
+| All weedy cells | 6061 | 10.0 | 9.4 |
+| Strict: 10+ weed pixels | 4976 | 5.5 | 5.4 |
+| 1-9 weed pixels | 1085 | 30.5 | 28.0 |
+| 10-29 weed pixels | 1447 | 11.0 | 10.8 |
+| 30-99 weed pixels | 2137 | 4.6 | 4.5 |
+| 100-625 weed pixels | 1392 | 1.2 | 1.0 |
+| Map 000 | 1799 | 7.6 | 7.9 |
+| Map 001 | 1934 | 3.7 | 4.5 |
+| Map 002 | 1529 | 15.8 | 14.1 |
+| Map 004 | 799 | 19.5 | 15.7 |
+
+Limit: at least 2 points fewer missed weedy cells in every seed.
+**Decision: STOP. The spray-cell loss does not beat the tuned baseline by the agreed limit.**
+
+10:44:55 Finished.

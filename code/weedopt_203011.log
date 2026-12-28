@@ -1,0 +1,74 @@
+12:12:17 map 000: 17 x 13 row-wise (seam 6.5, next best 10.3); weed 5.47%, crop 5.88% of the field; band means [83.9, 89.2, 77.4, 78.2]
+12:12:25 map 001: 16 x 11 row-wise (seam 6.5, next best 7.5); weed 6.63%, crop 4.48% of the field; band means [86.8, 87.9, 72.5, 79.9]
+12:12:36 map 002: 18 x 14 row-wise (seam 6.3, next best 10.8); weed 1.42%, crop 3.31% of the field; band means [84.7, 86.3, 78.7, 65.0]
+12:12:42 map 004: 13 x 9 row-wise (seam 5.2, next best 11.9); weed 2.12%, crop 3.88% of the field; band means [106.1, 100.9, 97.5, 74.2]
+12:13:03 map 006: 14 x 12 row-wise (seam 4.3, next best 12.4); weed 0.05%, crop 3.61% of the field; band means [137.1, 127.7, 115.8, 105.7]
+12:13:31 map 007: field outline keeps 59% of the image, 91% of weed and 98% of crop pixels
+12:13:32 map 007: 20 x 13 row-wise (seam 3.3, next best 14.4); weed 0.50%, crop 0.61% of the field; band means [114.0, 112.1, 91.9, 70.1]
+12:13:59 A: four bands Germany->Switzerland seed 1: home weed IoU 0.644; new weed IoU 0.028, crop IoU 0.000, missed 2.9%, clean sprayed 55.3%
+12:23:34 B: red-edge + NIR Germany->Switzerland seed 1: home weed IoU 0.581; new weed IoU 0.028, crop IoU 0.002, missed 41.0%, clean sprayed 45.4%
+12:24:20 C: fine-tuned, 1 block Germany->Switzerland seed 1: home weed IoU 0.628; new weed IoU 0.020, crop IoU 0.590, missed 13.1%, clean sprayed 39.8%
+12:25:05 C: fine-tuned, 2 blocks Germany->Switzerland seed 1: home weed IoU 0.633; new weed IoU 0.018, crop IoU 0.597, missed 79.8%, clean sprayed 7.1%
+12:25:50 C: fine-tuned, 4 blocks Germany->Switzerland seed 1: home weed IoU 0.660; new weed IoU 0.097, crop IoU 0.671, missed 37.1%, clean sprayed 17.2%
+12:25:56 A: four bands Germany->Switzerland seed 2: home weed IoU 0.657; new weed IoU 0.033, crop IoU 0.000, missed 5.8%, clean sprayed 49.8%
+12:35:22 B: red-edge + NIR Germany->Switzerland seed 2: home weed IoU 0.586; new weed IoU 0.022, crop IoU 0.010, missed 44.4%, clean sprayed 43.9%
+12:36:06 C: fine-tuned, 1 block Germany->Switzerland seed 2: home weed IoU 0.653; new weed IoU 0.044, crop IoU 0.000, missed 27.1%, clean sprayed 40.2%
+12:36:52 C: fine-tuned, 2 blocks Germany->Switzerland seed 2: home weed IoU 0.652; new weed IoU 0.039, crop IoU 0.033, missed 29.3%, clean sprayed 39.4%
+12:37:36 C: fine-tuned, 4 blocks Germany->Switzerland seed 2: home weed IoU 0.652; new weed IoU 0.042, crop IoU 0.067, missed 38.5%, clean sprayed 37.9%
+12:37:43 A: four bands Germany->Switzerland seed 3: home weed IoU 0.654; new weed IoU 0.056, crop IoU 0.004, missed 5.6%, clean sprayed 44.8%
+12:47:03 B: red-edge + NIR Germany->Switzerland seed 3: home weed IoU 0.583; new weed IoU 0.032, crop IoU 0.000, missed 48.9%, clean sprayed 39.2%
+12:47:49 C: fine-tuned, 1 block Germany->Switzerland seed 3: home weed IoU 0.654; new weed IoU 0.049, crop IoU 0.041, missed 27.6%, clean sprayed 41.0%
+12:48:33 C: fine-tuned, 2 blocks Germany->Switzerland seed 3: home weed IoU 0.647; new weed IoU 0.084, crop IoU 0.416, missed 60.8%, clean sprayed 5.4%
+12:49:17 C: fine-tuned, 4 blocks Germany->Switzerland seed 3: home weed IoU 0.650; new weed IoU 0.066, crop IoU 0.570, missed 91.3%, clean sprayed 1.5%
+12:49:25 A: four bands Switzerland->Germany seed 1: home weed IoU 0.427; new weed IoU 0.204, crop IoU 0.182, missed 25.0%, clean sprayed 31.3%
+12:58:46 B: red-edge + NIR Switzerland->Germany seed 1: home weed IoU 0.357; new weed IoU 0.256, crop IoU 0.177, missed 9.0%, clean sprayed 57.6%
+12:59:26 C: fine-tuned, 1 block Switzerland->Germany seed 1: home weed IoU 0.314; new weed IoU 0.405, crop IoU 0.311, missed 4.5%, clean sprayed 52.1%
+13:00:06 C: fine-tuned, 2 blocks Switzerland->Germany seed 1: home weed IoU 0.299; new weed IoU 0.450, crop IoU 0.570, missed 5.9%, clean sprayed 44.4%
+13:00:46 C: fine-tuned, 4 blocks Switzerland->Germany seed 1: home weed IoU 0.305; new weed IoU 0.495, crop IoU 0.612, missed 2.6%, clean sprayed 48.5%
+13:00:54 A: four bands Switzerland->Germany seed 2: home weed IoU 0.387; new weed IoU 0.224, crop IoU 0.156, missed 14.3%, clean sprayed 42.4%
+13:10:13 B: red-edge + NIR Switzerland->Germany seed 2: home weed IoU 0.317; new weed IoU 0.277, crop IoU 0.197, missed 8.4%, clean sprayed 60.2%
+13:10:54 C: fine-tuned, 1 block Switzerland->Germany seed 2: home weed IoU 0.343; new weed IoU 0.347, crop IoU 0.579, missed 13.6%, clean sprayed 21.7%
+13:11:34 C: fine-tuned, 2 blocks Switzerland->Germany seed 2: home weed IoU 0.363; new weed IoU 0.486, crop IoU 0.623, missed 3.8%, clean sprayed 38.2%
+13:12:14 C: fine-tuned, 4 blocks Switzerland->Germany seed 2: home weed IoU 0.372; new weed IoU 0.473, crop IoU 0.642, missed 4.8%, clean sprayed 39.2%
+13:12:21 A: four bands Switzerland->Germany seed 3: home weed IoU 0.385; new weed IoU 0.234, crop IoU 0.215, missed 12.4%, clean sprayed 39.3%
+13:21:36 B: red-edge + NIR Switzerland->Germany seed 3: home weed IoU 0.330; new weed IoU 0.249, crop IoU 0.059, missed 5.3%, clean sprayed 62.6%
+13:22:15 C: fine-tuned, 1 block Switzerland->Germany seed 3: home weed IoU 0.352; new weed IoU 0.234, crop IoU 0.587, missed 11.5%, clean sprayed 36.5%
+13:22:56 C: fine-tuned, 2 blocks Switzerland->Germany seed 3: home weed IoU 0.321; new weed IoU 0.364, crop IoU 0.629, missed 8.0%, clean sprayed 42.9%
+13:23:37 C: fine-tuned, 4 blocks Switzerland->Germany seed 3: home weed IoU 0.321; new weed IoU 0.534, crop IoU 0.651, missed 2.4%, clean sprayed 50.4%
+
+# Which fix restores trust in a new campaign?
+
+3 seeds, 25 cm cells, threshold set at home for 10% missed. Fine-tuning: 300 steps from the four-band model; cells in the 4 chosen blocks are never scored.
+
+| Option | Trained on | Tested on | Home weed IoU | New weed IoU | New crop IoU | Missed weedy cells (%) | Range | Clean cells sprayed (%) | Range | Within limits, every seed |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A: four bands | Germany | Switzerland | 0.652 | 0.039 | 0.001 | **4.8** | 2.9 to 5.8 | **50.0** | 44.8 to 55.3 | no |
+| B: red-edge + NIR | Germany | Switzerland | 0.583 | 0.027 | 0.004 | **44.7** | 41.0 to 48.9 | **42.8** | 39.2 to 45.4 | no |
+| C: fine-tuned, 1 block | Germany | Switzerland | 0.645 | 0.038 | 0.210 | **22.6** | 13.1 to 27.6 | **40.3** | 39.8 to 41.0 | no |
+| C: fine-tuned, 2 blocks | Germany | Switzerland | 0.644 | 0.047 | 0.349 | **56.6** | 29.3 to 79.8 | **17.3** | 5.4 to 39.4 | no |
+| C: fine-tuned, 4 blocks | Germany | Switzerland | 0.654 | 0.068 | 0.436 | **55.6** | 37.1 to 91.3 | **18.8** | 1.5 to 37.9 | no |
+| A: four bands | Switzerland | Germany | 0.400 | 0.221 | 0.185 | **17.2** | 12.4 to 25.0 | **37.7** | 31.3 to 42.4 | no |
+| B: red-edge + NIR | Switzerland | Germany | 0.334 | 0.261 | 0.145 | **7.6** | 5.3 to 9.0 | **60.2** | 57.6 to 62.6 | no |
+| C: fine-tuned, 1 block | Switzerland | Germany | 0.336 | 0.329 | 0.492 | **9.9** | 4.5 to 13.6 | **36.8** | 21.7 to 52.1 | no |
+| C: fine-tuned, 2 blocks | Switzerland | Germany | 0.327 | 0.433 | 0.607 | **5.9** | 3.8 to 8.0 | **41.8** | 38.2 to 44.4 | no |
+| C: fine-tuned, 4 blocks | Switzerland | Germany | 0.333 | 0.501 | 0.635 | **3.2** | 2.4 to 4.8 | **46.0** | 39.2 to 50.4 | no |
+
+## By map (mean of seeds): missed / clean sprayed (%)
+
+| Option | Trained on | Map 000 | Map 001 | Map 002 | Map 004 | Map 006 | Map 007 |
+|---|---|---|---|---|---|---|---|
+| A: four bands | Germany |  |  |  |  | 3.0 / 61.2 | 4.9 / 30.4 |
+| B: red-edge + NIR | Germany |  |  |  |  | 5.5 / 59.1 | 47.8 / 14.6 |
+| C: fine-tuned, 1 block | Germany |  |  |  |  | 10.6 / 52.1 | 23.6 / 16.1 |
+| C: fine-tuned, 2 blocks | Germany |  |  |  |  | 69.6 / 21.6 | 56.2 / 7.2 |
+| C: fine-tuned, 4 blocks | Germany |  |  |  |  | 54.4 / 24.7 | 56.2 / 5.5 |
+| A: four bands | Switzerland | 15.9 / 50.3 | 12.4 / 48.1 | 21.9 / 32.0 | 30.5 / 32.3 |  |  |
+| B: red-edge + NIR | Switzerland | 4.4 / 71.3 | 1.8 / 71.0 | 8.8 / 59.1 | 36.4 / 46.0 |  |  |
+| C: fine-tuned, 1 block | Switzerland | 7.6 / 49.8 | 6.0 / 52.2 | 15.1 / 28.5 | 21.5 / 33.5 |  |  |
+| C: fine-tuned, 2 blocks | Switzerland | 3.8 / 57.9 | 2.4 / 61.6 | 11.6 / 32.9 | 15.1 / 35.4 |  |  |
+| C: fine-tuned, 4 blocks | Switzerland | 1.6 / 61.2 | 1.0 / 64.7 | 7.4 / 36.7 | 9.2 / 41.7 |  |  |
+
+Limits in the new campaign: fewer than 15% of weedy cells missed and fewer than 20% of clean cells sprayed, in every seed and both directions.
+**Decision: PATH 3. Neither fix restores the limits with up to 4 labelled blocks. The paper is about detecting when a weed map cannot be trusted.**
+
+13:23:37 Finished.

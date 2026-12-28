@@ -1,0 +1,6 @@
+*.pt
+*.zip
+*.tar.gz
+data/
+data_galore/
+__pycache__/

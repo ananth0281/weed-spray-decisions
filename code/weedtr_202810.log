@@ -1,0 +1,93 @@
+12:30:19 map 000: 17 x 13 row-wise (seam 6.5, next best 10.3); weed 5.47%, crop 5.88% of the field; band means [83.9, 89.2, 77.4, 78.2]
+12:30:27 map 001: 16 x 11 row-wise (seam 6.5, next best 7.5); weed 6.63%, crop 4.48% of the field; band means [86.8, 87.9, 72.5, 79.9]
+12:30:37 map 002: 18 x 14 row-wise (seam 6.3, next best 10.8); weed 1.42%, crop 3.31% of the field; band means [84.7, 86.3, 78.7, 65.0]
+12:30:41 map 004: 13 x 9 row-wise (seam 5.2, next best 11.9); weed 2.12%, crop 3.88% of the field; band means [106.1, 100.9, 97.5, 74.2]
+12:30:42 unpacking /home/g700901/ananth/weed/data/weed/Tiles/Sequoia/006.zip
+12:31:25 map 006: 14 x 12 row-wise (seam 4.3, next best 12.4); weed 0.05%, crop 3.61% of the field; band means [137.1, 127.7, 115.8, 105.7]
+12:31:26 unpacking /home/g700901/ananth/weed/data/weed/Tiles/Sequoia/007.zip
+12:32:22 map 007: 20 x 13 row-wise (seam 3.3, next best 14.4); weed 0.32%, crop 0.36% of the field; band means [83.3, 91.1, 88.4, 76.6]
+12:32:26 Germany: band mean [89.2, 90.2, 80.5, 73.4] std [20.3, 19.2, 20.9, 19.4]
+12:32:28 Switzerland: band mean [109.5, 108.9, 100.4, 89.1] std [43.0, 33.6, 24.1, 27.6]
+12:33:35 Germany seed 1 epoch 25: loss 0.2361, weed IoU 0.6256 (0.8 min)
+12:34:22 Germany seed 1 epoch 50: loss 0.1966, weed IoU 0.6400 (1.6 min)
+12:35:06 Germany seed 1 epoch 75: loss 0.1776, weed IoU 0.6298 (2.4 min)
+12:35:52 Germany seed 1 epoch 100: loss 0.1734, weed IoU 0.6348 (3.1 min)
+12:35:58 Germany -> Germany (home) seed 1: weed IoU 0.645, missed 10.0%, clean cells sprayed 8.1%
+12:36:01 Germany -> Switzerland (new, as is) seed 1: weed IoU 0.005, missed 17.3%, clean cells sprayed 54.6%
+12:36:03 Germany -> Switzerland (new, images rescaled) seed 1: weed IoU 0.003, missed 65.1%, clean cells sprayed 44.8%
+12:37:12 Germany seed 2 epoch 25: loss 0.2255, weed IoU 0.6399 (0.9 min)
+12:38:04 Germany seed 2 epoch 50: loss 0.1895, weed IoU 0.6433 (1.7 min)
+12:38:51 Germany seed 2 epoch 75: loss 0.1720, weed IoU 0.6448 (2.5 min)
+12:39:38 Germany seed 2 epoch 100: loss 0.1684, weed IoU 0.6434 (3.3 min)
+12:39:45 Germany -> Germany (home) seed 2: weed IoU 0.645, missed 10.0%, clean cells sprayed 8.0%
+12:39:47 Germany -> Switzerland (new, as is) seed 2: weed IoU 0.005, missed 9.1%, clean cells sprayed 53.2%
+12:39:49 Germany -> Switzerland (new, images rescaled) seed 2: weed IoU 0.005, missed 59.1%, clean cells sprayed 42.9%
+12:40:58 Germany seed 3 epoch 25: loss 0.2267, weed IoU 0.6193 (0.9 min)
+12:41:45 Germany seed 3 epoch 50: loss 0.2011, weed IoU 0.6411 (1.6 min)
+12:42:33 Germany seed 3 epoch 75: loss 0.1711, weed IoU 0.6442 (2.4 min)
+12:43:17 Germany seed 3 epoch 100: loss 0.1650, weed IoU 0.6406 (3.2 min)
+12:43:25 Germany -> Germany (home) seed 3: weed IoU 0.652, missed 10.0%, clean cells sprayed 7.4%
+12:43:27 Germany -> Switzerland (new, as is) seed 3: weed IoU 0.004, missed 31.8%, clean cells sprayed 48.0%
+12:43:29 Germany -> Switzerland (new, images rescaled) seed 3: weed IoU 0.004, missed 78.0%, clean cells sprayed 29.4%
+12:44:29 Switzerland seed 1 epoch 25: loss 0.2795, weed IoU 0.3250 (0.9 min)
+12:45:17 Switzerland seed 1 epoch 50: loss 0.2003, weed IoU 0.4357 (1.7 min)
+12:46:04 Switzerland seed 1 epoch 75: loss 0.2063, weed IoU 0.4402 (2.4 min)
+12:46:56 Switzerland seed 1 epoch 100: loss 0.1818, weed IoU 0.4236 (3.3 min)
+12:47:00 Switzerland -> Switzerland (home) seed 1: weed IoU 0.440, missed 9.7%, clean cells sprayed 6.6%
+12:47:06 Switzerland -> Germany (new, as is) seed 1: weed IoU 0.015, missed 75.5%, clean cells sprayed 9.8%
+12:47:11 Switzerland -> Germany (new, images rescaled) seed 1: weed IoU 0.066, missed 52.8%, clean cells sprayed 16.7%
+12:48:12 Switzerland seed 2 epoch 25: loss 0.2591, weed IoU 0.3859 (0.9 min)
+12:49:04 Switzerland seed 2 epoch 50: loss 0.2090, weed IoU 0.4027 (1.7 min)
+12:49:50 Switzerland seed 2 epoch 75: loss 0.1923, weed IoU 0.4093 (2.5 min)
+12:50:36 Switzerland seed 2 epoch 100: loss 0.2029, weed IoU 0.4087 (3.3 min)
+12:50:39 Switzerland -> Switzerland (home) seed 2: weed IoU 0.447, missed 9.7%, clean cells sprayed 7.1%
+12:50:44 Switzerland -> Germany (new, as is) seed 2: weed IoU 0.053, missed 36.8%, clean cells sprayed 37.2%
+12:50:49 Switzerland -> Germany (new, images rescaled) seed 2: weed IoU 0.117, missed 14.0%, clean cells sprayed 44.3%
+12:51:51 Switzerland seed 3 epoch 25: loss 0.2614, weed IoU 0.3559 (0.9 min)
+12:52:40 Switzerland seed 3 epoch 50: loss 0.2048, weed IoU 0.4254 (1.7 min)
+12:53:27 Switzerland seed 3 epoch 75: loss 0.1881, weed IoU 0.3482 (2.5 min)
+12:54:14 Switzerland seed 3 epoch 100: loss 0.1977, weed IoU 0.4029 (3.3 min)
+12:54:18 Switzerland -> Switzerland (home) seed 3: weed IoU 0.427, missed 9.7%, clean cells sprayed 6.4%
+12:54:24 Switzerland -> Germany (new, as is) seed 3: weed IoU 0.033, missed 62.9%, clean cells sprayed 23.0%
+12:54:29 Switzerland -> Germany (new, images rescaled) seed 3: weed IoU 0.081, missed 28.5%, clean cells sprayed 43.5%
+
+# Transfer test: does the 10% missed-weed limit hold in a new campaign?
+
+U-Net ResNet-34, four shared bands, 3 seeds, 25 cm cells. The threshold is set on the home campaign. Held-out blocks only; maps 003 and 005 not used.
+
+| Trained on | Tested on | Images | Weed IoU | Crop IoU | Missed weedy cells (%), target 10 | Range over seeds | Clean cells sprayed (%) | Clean sprayed if threshold is re-tuned (%) | Calibration error (%) |
+|---|---|---|---|---|---|---|---|---|---|
+| Germany | Germany | home | 0.647 | 0.759 | **10.0** | 10.0 to 10.0 | 7.8 | 7.8 | 0.80 |
+| Germany | Switzerland | new, as is | 0.005 | 0.003 | **19.4** | 9.1 to 31.8 | 51.9 | 62.2 | 18.29 |
+| Germany | Switzerland | new, images rescaled | 0.004 | 0.003 | **67.4** | 59.1 to 78.0 | 39.0 | 85.9 | 9.34 |
+| Switzerland | Switzerland | home | 0.438 | 0.772 | **9.7** | 9.7 to 9.7 | 6.7 | 6.7 | 0.10 |
+| Switzerland | Germany | new, as is | 0.034 | 0.147 | **58.4** | 36.8 to 75.5 | 23.3 | 64.8 | 3.65 |
+| Switzerland | Germany | new, images rescaled | 0.088 | 0.304 | **31.8** | 14.0 to 52.8 | 34.9 | 64.3 | 3.49 |
+
+## By map (mean of seeds)
+
+| Trained on | Images | Map | Weedy cells | Missed (%) | Clean sprayed (%) |
+|---|---|---|---|---|---|
+| Germany | home | 000 | 1799 | 6.5 | 13.7 |
+| Germany | home | 001 | 1934 | 3.7 | 16.5 |
+| Germany | home | 002 | 1529 | 18.8 | 4.5 |
+| Germany | home | 004 | 799 | 16.1 | 6.8 |
+| Germany | new, as is | 006 | 54 | 7.4 | 54.0 |
+| Germany | new, as is | 007 | 264 | 21.8 | 49.8 |
+| Germany | new, images rescaled | 006 | 54 | 22.2 | 41.7 |
+| Germany | new, images rescaled | 007 | 264 | 76.6 | 36.4 |
+| Switzerland | home | 006 | 54 | 16.7 | 2.4 |
+| Switzerland | home | 007 | 264 | 8.3 | 11.0 |
+| Switzerland | new, as is | 000 | 1799 | 65.7 | 24.5 |
+| Switzerland | new, as is | 001 | 1934 | 71.0 | 16.8 |
+| Switzerland | new, as is | 002 | 1529 | 38.2 | 23.4 |
+| Switzerland | new, as is | 004 | 799 | 50.1 | 25.6 |
+| Switzerland | new, images rescaled | 000 | 1799 | 30.6 | 42.5 |
+| Switzerland | new, images rescaled | 001 | 1934 | 44.0 | 36.4 |
+| Switzerland | new, images rescaled | 002 | 1529 | 17.6 | 32.1 |
+| Switzerland | new, images rescaled | 004 | 799 | 31.7 | 35.0 |
+
+Rule (Germany to Switzerland, images rescaled, every seed): missed at least 15%, or clean cells sprayed at least 20%.
+**Decision: CONTINUE. The limit set at home does not hold in the new campaign.**
+
+12:54:29 Finished.
